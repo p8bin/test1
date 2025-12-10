@@ -13,8 +13,8 @@ func main() {
 
 	slog.SetLogLoggerLevel(slog.LevelDebug)
 
-	slog.Debug("hello, world")
-	slog.Info("hello, world")
+	slog.Debug("hello, world") /////
+	slog.Info("hello, world")  /////
 
 	slog.Warn("hello, world")
 
