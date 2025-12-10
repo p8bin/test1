@@ -15,7 +15,9 @@ func main() {
 
 	slog.Debug("hello, world")
 	slog.Info("hello, world")
+
 	slog.Warn("hello, world")
+
 	slog.Error("hello, world")
 
 	func() {
