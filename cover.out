@@ -1,3 +1,0 @@
-mode: set
-test/test1/main.go:32.12,64.2 11 1
-test/test1/main.go:66.13,68.2 1 0
